@@ -5,51 +5,58 @@
 /* ---------- 1. Dados das orações ---------- */
 // Oração do card de destaque (primeiro slide do hero)
 const oracaoDestaque = {
-  id: "coroa-lagrimas",
-  titulo: "Coroa das Lágrimas de Nossa Senhora",
-  categoria: "Consagração",
-  descricao: "Medite as dores da Virgem Maria e ofereça, por suas lágrimas, os seus pedidos a Jesus.",
-  imagem: "../assets/hero-lagrimas.jpg.jpeg",
-  alt: "Imagem de Nossa Senhora com uma lágrima, iluminada por velas",
-  data: "15 de setembro de 2026",
+  id: "terco-sao-jose",
+  titulo: "Terço de São José",
+  categoria: "Patriarca",
+  descricao: "Honre São José, patrono da Igreja, e confie suas necessidades à sua proteção paterna.",
+  imagem: "../assets/saojose.jpeg",
+  alt: "Imagem de São José segurando o Menino Jesus",
+  data: "19 de março de 2026",
   texto: [
-    "Ó Jesus crucificado, prostrados a vossos pés, nós vos oferecemos as lágrimas d'Aquela que, com tanto amor e compaixão, vos acompanhou no caminho doloroso do Calvário.",
-    "Nas contas grandes: Vede, ó Jesus, que são as lágrimas d'Aquela que mais vos amou na terra e que mais vos ama no Céu.",
-    "Nas contas pequenas: Ó Jesus, atendei os nossos rogos, pelas lágrimas de vossa Mãe Santíssima.",
-    "Ao final: Virgem Santíssima e Mãe das Dores, nós vos pedimos que junteis os vossos rogos aos nossos, a fim de que Jesus, vosso divino Filho, ouça as nossas súplicas. Amém."
+    "<strong>Nas contas grandes:</strong> Meu glorioso São José, nas vossas maiores aflições e tribulações, não vos valeu o anjo do Senhor? Valei-me, São José!",
+    "<strong>Nas contas pequenas:</strong> Valei-me, São José.",
+    "<strong>No fim, reze este oferecimento:</strong> \"A vós, glorioso São José, ofereço este terço em louvor e glória de Jesus e Maria, para que seja minha luz e guia, minha proteção e defesa, minha fortaleza e alegria em todos os meus trabalhos e tribulações, principalmente na hora da agonia.",
+    "Pelo nome de Jesus, pela glória de Maria, imploro o vosso poderoso patrocínio, para que me alcanceis a graça que tanto desejo. Falai em meu favor, advogai a minha causa no Céu e na Terra, alegrai a minha alma para honra de Jesus, de Maria e vossa. Amém.\""
   ]
 };
 
 // Os 3 cards da lista (gerados dinamicamente)
 const oracoes = [
   {
-    id: "ladainha",
-    titulo: "Ladainha de Nossa Senhora",
-    categoria: "Ladainha",
-    descricao: "Invoque os títulos de Maria e peça a sua intercessão materna.",
-    imagem: "../assets/ladainha.jpg.jpeg",
-    alt: "Altar barroco com imagem coroada de Nossa Senhora, lírios e velas",
-    data: "8 de setembro de 2026",
+    id: "alma-de-cristo",
+    titulo: "Alma de Cristo",
+    categoria: "Oração",
+    descricao: "Uma súplica pela santificação, proteção e união eterna com Cristo.",
+    imagem: "../assets/almadecristo.png",
+    alt: "Crucifixo iluminado por raios vermelhos e brancos vindos de um vitral",
+    data: "6 de dezembro de 2026",
     texto: [
-      "Senhor, tende piedade de nós. Cristo, tende piedade de nós. Senhor, tende piedade de nós.",
-      "Santa Maria, rogai por nós. Santa Mãe de Deus, rogai por nós. Santa Virgem das virgens, rogai por nós.",
-      "Mãe de Cristo, Mãe da Igreja, Mãe da divina graça, Mãe puríssima, Mãe castíssima — rogai por nós.",
-      "Rainha dos Anjos, Rainha dos Patriarcas, Rainha da Paz — rogai por nós.",
-      "Rogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo. Amém."
+      "Alma de Cristo, santificai-me.",
+      "Corpo de Cristo, salvai-me.",
+      "Sangue de Cristo, inebriai-me.",
+      "Água do lado de Cristo, lavai-me.",
+      "Paixão de Cristo, confortai-me.",
+      "Ó bom Jesus, ouvi-me.",
+      "Dentro de Vossas chagas, escondei-me.",
+      "Não permitais que eu me separe de Vós.",
+      "Do inimigo maligno defendei-me.",
+      "Na hora da minha morte, chamai-me.",
+      "Mandai-me ir para Vós, para que Vos louve com os Vossos Santos pelos séculos dos séculos. Amém."
     ]
   },
   {
-    id: "coroinha",
-    titulo: "Coroinha de Nossa Senhora",
-    categoria: "Coroinha",
-    descricao: "Uma oração simples e bela para honrar as virtudes da Virgem Maria.",
-    imagem: "../assets/coroinha.jpg.jpeg",
-    alt: "Mãos em oração segurando um terço azul diante de uma imagem de Maria",
-    data: "12 de outubro de 2026",
-    texto: [
-      "Bendita seja a santa e imaculada Conceição da Bem-aventurada Virgem Maria, Mãe de Deus.",
-      "Rezam-se três Pai-Nossos e doze Ave-Marias, oferecendo cada dezena às grandezas de Maria: sua excelência, seu poder e sua bondade.",
-      "Ó Maria, concebida sem pecado, rogai por nós que recorremos a vós. Amém."
+     id: "terco-sao-jose",
+  titulo: "Terço de São José",
+  categoria: "Patriarca",
+  descricao: "Honre São José, patrono da Igreja, e confie suas necessidades à sua proteção paterna.",
+  imagem: "../assets/saojose.jpeg",
+  alt: "Imagem de São José segurando o Menino Jesus",
+  data: "19 de março de 2026",
+  texto: [
+    "<strong>Nas contas grandes:</strong> Meu glorioso São José, nas vossas maiores aflições e tribulações, não vos valeu o anjo do Senhor? Valei-me, São José!",
+    "<strong>Nas contas pequenas:</strong> Valei-me, São José.",
+    "<strong>No fim, reze este oferecimento:</strong> \"A vós, glorioso São José, ofereço este terço em louvor e glória de Jesus e Maria, para que seja minha luz e guia, minha proteção e defesa, minha fortaleza e alegria em todos os meus trabalhos e tribulações, principalmente na hora da agonia.",
+    "Pelo nome de Jesus, pela glória de Maria, imploro o vosso poderoso patrocínio, para que me alcanceis a graça que tanto desejo. Falai em meu favor, advogai a minha causa no Céu e na Terra, alegrai a minha alma para honra de Jesus, de Maria e vossa. Amém.\""
     ]
   },
   {
@@ -77,7 +84,7 @@ const todasOracoes = [oracaoDestaque, ...oracoes].reduce((mapa, o) => {
 }, {});
 
 // Orações exibidas no carrossel do hero (na ordem dos slides)
-const destaquesCarrossel = ["coroa-lagrimas", "misericordia", "ladainha"];
+const destaquesCarrossel = ["terco-sao-jose", "misericordia", "alma-de-cristo"];
 
 // Respeita a preferência do usuário por menos movimento
 const reduzirMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -99,7 +106,7 @@ function renderizarCards() {
           <span class="tag">${o.categoria}</span>
           <h3 class="card__title">${o.titulo}</h3>
           <p class="card__desc">${o.descricao}</p>
-          <time class="card__date">${o.data}</time>
+         
         </div>
       </button>`
     )
