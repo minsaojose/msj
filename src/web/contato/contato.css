@@ -1,0 +1,81 @@
+.contact-page {
+  background: #ffffff;
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+.contact-page .contact-hero {
+  padding-top: calc(var(--header-height) + var(--spacing-md));
+  padding-bottom: var(--spacing-md);
+}
+
+.contact-page .contact-hero h1 {
+
+  font-size: clamp(2.5rem, 5vw, 3rem);
+  margin-bottom: var(--spacing-xs);
+}
+.eyebrow {
+  color: #ffffff;
+}
+.contact-page .contact-hero p {
+  max-width: 600px;
+  color: var(--color-muted);
+  margin: 0 auto;
+}
+
+.contact-page .contact-section {
+  padding-top: 0;
+  background: #ffffff;
+}
+
+.contact-page .contacts {
+  grid-template-columns: repeat(5, 1fr);
+  margin-bottom: 0;
+}
+
+.contact-page .contact {
+  min-height: 245px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-page .contact h4 {
+  margin-bottom: var(--spacing-xs);
+}
+
+.contact-page .contact p {
+  flex: 1;
+}
+
+.contact-page .contact__icon {
+  font-size: 1.25rem;
+}
+
+.section--dark { background: var(--color-gold); color: var(--color-light); }
+
+.school{
+  background-color: var(--color-dark);
+}
+.eyebrow {
+  background-color: #d2c3f6;
+  color: var(--color-dark);
+}
+@media (max-width: 1100px) {
+  .contact-page .contacts {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .contact-page .contact-hero {
+    padding-top: calc(var(--header-height) + var(--spacing-lg));
+  }
+
+  .contact-page .contact-hero h1 {
+    font-size: 2.7rem;
+  }
+
+  .contact-page .contacts {
+    grid-template-columns: 1fr;
+  }
+}
